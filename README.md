@@ -1,7 +1,7 @@
 # 120 Days of AI/ML (`#120DaysOfAIML`)
 
 > **120 Days · 10 Phases · 37 Levels · 203 Sections · 1,505 Topics**  
-> From Python fundamentals to production-grade LLM, RAG, agentic AI, MLOps, and Forward Deployed Engineering (FDE) systems — adapted from the **AI/ML Engineer Roadmap** by `@aditi_py`.
+> > From Python fundamentals to production-grade LLM, RAG, agentic AI, MLOps, and Forward Deployed Engineering (FDE) systems — following a structured **AI/ML Engineer Roadmap**.
 
 ---
 
