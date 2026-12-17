@@ -1,1 +1,1 @@
-# 120-days-ai-ml-fde
+# 120-days-aiml
