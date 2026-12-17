@@ -1,0 +1,9 @@
+cd C:\Users\Rohit\120-AIML
+
+@"
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
+"@ | Set-Content .gitignore
