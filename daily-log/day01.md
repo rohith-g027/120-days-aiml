@@ -21,11 +21,11 @@ Following the **AI/ML Engineer Roadmap** (37 Levels · 203 Sections · 1,505 Top
 
 | Roadmap Section | Topic | Notebook | Concept Sections | Status |
 | :--- | :--- | :--- | :---: | :--- |
-| `0.1` | Python Fundamentals | [01_Python_Fundamentals.ipynb](./01-software-engineering/Python/01_Python_Fundamentals.ipynb) | 9 | Concepts Done · Problems Pending |
-| `0.2` | Python Data Types | [02_Python_Data_Types.ipynb](./01-software-engineering/Python/02_Python_Data_Types.ipynb) | 11 | Concepts Done · Problems Pending |
-| `0.3` | Strings | [03_Strings.ipynb](./01-software-engineering/Python/03_Strings.ipynb) | 10 | Concepts Done · Problems Pending |
-| `0.4` | Lists | [04_Lists.ipynb](./01-software-engineering/Python/04_Lists.ipynb) | 11 | Concepts Done · Problems Pending |
-| `0.5` | Tuples | [05_Tuples.ipynb](./01-software-engineering/Python/05_Tuples.ipynb) | 7 | Concepts Done · Problems Pending |
+| `0.1` | Python Fundamentals | [01_Python_Fundamentals.ipynb](https://github.com/rohith-g027/120-days-aiml/blob/main/01-software-engineering/Python/01_Python_Fundamentals.ipynb) | 9 | Concepts Done · Problems Pending |
+| `0.2` | Python Data Types | [02_Python_Data_Types.ipynb](https://github.com/rohith-g027/120-days-aiml/blob/main/01-software-engineering/Python/02_Python_Data_Types.ipynb) | 11 | Concepts Done · Problems Pending |
+| `0.3` | Strings | [03_Strings.ipynb](https://github.com/rohith-g027/120-days-aiml/blob/main/01-software-engineering/Python/03_Strings.ipynb) | 10 | Concepts Done · Problems Pending |
+| `0.4` | Lists | [04_Lists.ipynb](https://github.com/rohith-g027/120-days-aiml/blob/main/01-software-engineering/Python/04_Lists.ipynb) | 11 | Concepts Done · Problems Pending |
+| `0.5` | Tuples | [05_Tuples.ipynb](https://github.com/rohith-g027/120-days-aiml/blob/main/01-software-engineering/Python/05_Tuples.ipynb) | 7 | Concepts Done · Problems Pending |
 
 ---
 
